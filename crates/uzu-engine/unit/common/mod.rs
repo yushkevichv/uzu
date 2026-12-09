@@ -14,6 +14,7 @@ pub mod moe;
 pub mod path;
 pub mod perf;
 pub mod proptest;
+pub mod tail_biting_trellis_stub;
 pub mod util;
 
 #[path = "../bench_cold_pool_test.rs"]
